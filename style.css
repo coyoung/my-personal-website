@@ -1,0 +1,188 @@
+/* ── General Styles ── */
+
+body {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+a {
+  color: #4f9ef7;
+}
+
+a:hover {
+  color: #a0c4ff;
+}
+
+/* ── Header ── */
+
+header {
+  background-color: #16213e;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 3px solid #4f9ef7;
+}
+
+header h1 {
+  font-size: 48px;
+  margin: 0 0 8px 0;
+}
+
+header p {
+  font-size: 18px;
+  color: #a0b4cc;
+  margin: 0 0 20px 0;
+}
+
+header a {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #4f9ef7;
+  color: #ffffff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header a:hover {
+  background-color: #2a7de1;
+  color: #ffffff;
+}
+
+/* ── Sections ── */
+
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 28px;
+  border-bottom: 2px solid #4f9ef7;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* ── About ── */
+
+.headshot {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #c8d6e5;
+}
+
+/* ── Skills ── */
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background-color: #16213e;
+  border: 1px solid #4f9ef7;
+  color: #4f9ef7;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* ── Projects ── */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 400px;
+}
+
+.project-card {
+  background-color: #16213e;
+  border: 1px solid #2a4a7f;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.project-card h3 {
+  font-size: 18px;
+  margin: 0 0 10px 0;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: #a0b4cc;
+  line-height: 1.6;
+  margin: 0 0 15px 0;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+.project-card a {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ── Contact ── */
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.contact-list li span {
+  color: #a0b4cc;
+  margin-right: 8px;
+}
+
+/* ── Footer ── */
+
+footer {
+  background-color: #16213e;
+  text-align: center;
+  padding: 20px;
+  color: #a0b4cc;
+  font-size: 14px;
+  margin-top: 60px;
+  border-top: 2px solid #2a4a7f;
+}
+
+/* ── Media Queries ── */
+
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  .projects-grid {
+    max-width: 100%;
+  }
+}
